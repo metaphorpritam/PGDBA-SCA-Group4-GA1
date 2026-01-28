@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Large local datasets
+walmart_case_sample_data.csv
